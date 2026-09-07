@@ -30,12 +30,13 @@ enforcement work — not as a first or a novel capability.
 - Negative results get reported, not buried. An adversarial prior-art pass on VMAG refuted all
   eight of my own novelty claims; I rewrote the positioning rather than the claims.
 
-### Public repositories
+### Other work
 
-- **[rl_benchmark](https://github.com/Michaelwei08/rl_benchmark)** — offline analysis of whether
-  prediction-check scores computed over *rollout prefixes* can serve as a cheap reward signal for
-  RL, and whether a partial-trajectory score predicts eventual task success. Tests the necessary
-  offline properties of the signal rather than claiming a downstream RL improvement.
+- An offline study of whether prediction-check scores computed over *rollout prefixes* can serve
+  as a cheap reward signal for RL — specifically, whether a partial-trajectory score predicts
+  eventual task success. It tests the necessary offline properties of the signal rather than
+  claiming a downstream RL improvement. The repository is private because it carries rollout data
+  I do not have redistribution rights to.
 - **[personal-website](https://github.com/Michaelwei08/personal-website)** — source for
   [cpwei.qzz.io](https://cpwei.qzz.io).
 
