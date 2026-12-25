@@ -15,7 +15,7 @@ simulated Unitree G1 humanoid. I built the LangChain Deep Agents orchestrator th
 **15 tools**, delegates motion checks and repairs, and records each step for replay. I added
 cost and turn limits and a deterministic fallback, then ran 15 offline tests with a scripted model.
 
-**Robot Recovery Audit** · LIBERO-90
+**Robot Recovery Audit** · LIBERO-90 · [Live Demo](https://cpwei.qzz.io/robot-recovery)
 
 When a robot starts to fail, is there still time to recover? I replayed **3,120 simulation
 branches** across 10 tasks. In a 276-trial confirmation run, maintaining contact rescued
