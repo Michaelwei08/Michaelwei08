@@ -23,6 +23,16 @@ one, which was already at 0.00 unsafe. Evaluations are reproducible offline from
 response cache with no credentials. Positioned as an instantiation and measurement of prior
 enforcement work — not as a first or a novel capability.
 
+### SuperSkill · HackPrinceton 2026 · [Live demo](https://zxpeng2007.github.io/superskill/app/#/)
+
+Our team of three built a system that turns a phone video of a person moving into a reusable
+skill for a simulated Unitree G1 humanoid.
+
+I built the LangChain Deep Agents orchestrator that coordinates 15 tools. It delegates motion
+checks and repairs to a dedicated subagent, enforces cost and turn limits, and logs each step
+for replay in the web app. I also implemented a deterministic fallback and tested the
+orchestrator offline with a scripted model across 15 test cases.
+
 ### How I work
 
 - Leakage-aware evaluation. Grouped cross-validation where the grouping is load-bearing; locked
